@@ -1,5 +1,5 @@
 # MRGC-32
-![MRGC32](https://drive.google.com/thumbnail?id=16FcFCxFf_vnxGATf8aDxGbY9KEqCP8bd_ID&sz=w1000)
+<img align="right" width="800" height="800" src="https://drive.google.com/thumbnail?id=16FcFCxFf_vnxGATf8aDxGbY9KEqCP8bd_ID&sz=w1000">
 <br />
 <br />
 <br />
