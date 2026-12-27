@@ -1,5 +1,5 @@
 # MRGC-32
-<img align="right" width="800" height="800" src="https://nextcloudpi.local/s/t5FEH9FtHN3QQPR">
+![MRGC32](https://drive.google.com/thumbnail?id=16FcFCxFf_vnxGATf8aDxGbY9KEqCP8bd_ID&sz=w1000)
 <br />
 <br />
 <br />
